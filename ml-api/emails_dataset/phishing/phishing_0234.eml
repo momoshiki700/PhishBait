@@ -1,0 +1,15 @@
+From: Billing <billing@mailer.example>
+To: user@example.edu
+Subject: Unpaid Invoice #8080 - Immediate Action Required
+Date: Sat, 11 Oct 2025 16:37:40 -0000
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hello Brian,
+
+Our records show an outstanding invoice #7481. Click to view and pay now:
+
+https://click.mailer.example.net/?id=571413
+
+Thank you.

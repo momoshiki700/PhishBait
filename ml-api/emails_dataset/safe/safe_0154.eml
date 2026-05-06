@@ -1,0 +1,14 @@
+From: Orders <orders@bank-secure.com>
+To: user@example.edu
+Subject: Your QuickBuy order #4654 has shipped
+Date: Sat, 11 Oct 2025 16:37:41 -0000
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Hi Alex,
+
+Good news — your order #6431 has shipped. Estimated delivery: 2025-10-18.
+Track: https://secure.bank-secure.com.info/?id=293194
+
+Thanks for shopping with QuickBuy!

@@ -1,0 +1,14 @@
+From: Orders <orders@notify-payments.com>
+To: user@example.edu
+Subject: Your ShopEasy order #6940 has shipped
+Date: Sat, 11 Oct 2025 16:37:41 -0000
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Hi Ethan,
+
+Good news — your order #5991 has shipped. Estimated delivery: 2025-10-12.
+Track: https://confirm.notify-payments.com.com/?id=333159
+
+Thanks for shopping with ShopEasy!

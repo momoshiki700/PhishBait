@@ -1,0 +1,14 @@
+From: Orders <orders@notify-payments.com>
+To: user@example.edu
+Subject: Your MegaMall order #6282 has shipped
+Date: Sat, 11 Oct 2025 16:37:41 -0000
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Hi Jamal,
+
+Good news — your order #6504 has shipped. Estimated delivery: 2025-10-19.
+Track: https://action.notify-payments.com.org/?id=274721
+
+Thanks for shopping with MegaMall!

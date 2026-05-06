@@ -1,0 +1,14 @@
+From: Orders <orders@trusted-service.org>
+To: user@example.edu
+Subject: Your UrbanStore order #6882 has shipped
+Date: Sat, 11 Oct 2025 16:37:41 -0000
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Hi Ivy,
+
+Good news — your order #5177 has shipped. Estimated delivery: 2025-10-16.
+Track: https://track.trusted-service.org.net/?id=519492
+
+Thanks for shopping with UrbanStore!

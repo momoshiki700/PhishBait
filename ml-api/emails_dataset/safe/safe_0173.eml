@@ -1,0 +1,14 @@
+From: Orders <orders@notify-payments.com>
+To: user@example.edu
+Subject: Your QuickBuy order #7542 has shipped
+Date: Sat, 11 Oct 2025 16:37:41 -0000
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Hi Ethan,
+
+Good news — your order #3236 has shipped. Estimated delivery: 2025-10-17.
+Track: https://confirm.notify-payments.com.info/?id=608306
+
+Thanks for shopping with QuickBuy!

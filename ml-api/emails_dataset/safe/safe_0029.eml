@@ -1,0 +1,14 @@
+From: Orders <orders@mailer.example>
+To: user@example.edu
+Subject: Your MegaMall order #6886 has shipped
+Date: Sat, 11 Oct 2025 16:37:41 -0000
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Hi Farah,
+
+Good news — your order #1584 has shipped. Estimated delivery: 2025-10-15.
+Track: https://click.mailer.example.net/?id=612997
+
+Thanks for shopping with MegaMall!

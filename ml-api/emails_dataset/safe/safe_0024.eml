@@ -1,0 +1,14 @@
+From: Orders <orders@mailer.example>
+To: user@example.edu
+Subject: Your QuickBuy order #2816 has shipped
+Date: Sat, 11 Oct 2025 16:37:41 -0000
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Hi Jamal,
+
+Good news — your order #2240 has shipped. Estimated delivery: 2025-10-19.
+Track: https://verify.mailer.example.info/?id=825846
+
+Thanks for shopping with QuickBuy!
